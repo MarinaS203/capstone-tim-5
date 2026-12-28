@@ -1,12 +1,5 @@
-# tok/
+# dashboard/
 
-> SQL fajlovi koje job pokreće, po jedan fajl za jednu tabelu, u folderu sloja kom tabela pripada.
+> Izvezen dashboard (`*.lvdash.json`), i uputstvo kako se od njega pravi dashboard u praznom workspace-u.
 
-| Folder | Šta je u njemu | Od časa |
-|---|---|---|
-| `raw/` | učitavanje fajlova onakvih kakvi su stigli | 41 |
-| `refined/` | očišćene tabele, jedan red po stvari | 41 |
-| `modeled/` | tabele koje čita izveštaj | 41 |
-| `kontrola/` | tabele koje pamte šta je odobreno, a šta zaustavljeno | 43 |
-
-Na vrhu svakog fajla, kao komentar: koju tabelu pravi, šta je u njoj jedan red, koje parametre čita, i kako se puni.
+Šta dashboard pokazuje i kome, piše u [docs/05-dashboard.md](../docs/05-dashboard.md).
